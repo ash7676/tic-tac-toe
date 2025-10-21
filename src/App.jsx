@@ -1,9 +1,22 @@
+import GameBoard from "./GameBoard"
+import Player from "./Player"
 
 function App() {
   
-
   return (
-<p>coming soon</p> )
+    <main>
+      <div id="game-container">
+
+      <ol id="players">
+        <Player initialName="Ronald" symbol="X"/>
+        <Player initialName="Harry" symbol="X"/>
+      </ol>
+
+      </div>
+
+      <GameBoard/>
+    </main>
+  )
 }
 
 export default App
